@@ -52,3 +52,6 @@ packages/
 *.dll
 *.sys
 *.zip
+
+# --- Unused dumped headers ---
+cs2autobunnyhop/Cs2/

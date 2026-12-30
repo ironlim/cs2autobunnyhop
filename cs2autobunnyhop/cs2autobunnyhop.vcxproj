@@ -131,27 +131,6 @@
     <ClCompile Include="cs2autobunnyhop.cpp" />
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="Cs2\animationsystem_dll.hpp" />
-    <ClInclude Include="Cs2\buttons.hpp" />
-    <ClInclude Include="Cs2\client_dll.hpp" />
-    <ClInclude Include="Cs2\engine2_dll.hpp" />
-    <ClInclude Include="Cs2\host_dll.hpp" />
-    <ClInclude Include="Cs2\interfaces.hpp" />
-    <ClInclude Include="Cs2\materialsystem2_dll.hpp" />
-    <ClInclude Include="Cs2\networksystem_dll.hpp" />
-    <ClInclude Include="Cs2\offsets.hpp" />
-    <ClInclude Include="Cs2\panorama_dll.hpp" />
-    <ClInclude Include="Cs2\particles_dll.hpp" />
-    <ClInclude Include="Cs2\pulse_system_dll.hpp" />
-    <ClInclude Include="Cs2\rendersystemdx11_dll.hpp" />
-    <ClInclude Include="Cs2\resourcesystem_dll.hpp" />
-    <ClInclude Include="Cs2\scenesystem_dll.hpp" />
-    <ClInclude Include="Cs2\schemasystem_dll.hpp" />
-    <ClInclude Include="Cs2\server_dll.hpp" />
-    <ClInclude Include="Cs2\soundsystem_dll.hpp" />
-    <ClInclude Include="Cs2\steamaudio_dll.hpp" />
-    <ClInclude Include="Cs2\vphysics2_dll.hpp" />
-    <ClInclude Include="Cs2\worldrenderer_dll.hpp" />
     <ClInclude Include="offsets.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
