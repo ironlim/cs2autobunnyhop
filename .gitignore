@@ -1,0 +1,54 @@
+############################################################
+# Visual Studio / C++ .gitignore
+############################################################
+
+# --- IDE / user-specific files ---
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.VC.db
+*.VC.VC.opendb
+*.ipch
+*.aps
+
+# --- Build directories ---
+x64/
+x86/
+Debug/
+Release/
+Intermediate/
+[Oo]bj/
+[Bb]in/
+bld/
+packages/
+
+# --- Build intermediates, symbols & logs ---
+*.obj
+*.pdb
+*.tlog
+*.ilk
+*.idb
+*.ipdb
+*.iobj
+*.exp
+*.pch
+*.sbr
+*.bsc
+*.tlh
+*.tli
+*.res
+*.lastbuildstate
+*.log
+*.recipe
+*.FileListAbsolute.txt
+*.obj.dt.d.json
+*.obj.dt.module.json
+*.obj.dt.module.json.command
+
+# --- Compiled binaries & archives ---
+*.exe
+*.dll
+*.sys
+*.zip

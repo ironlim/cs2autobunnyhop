@@ -1,0 +1,93 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Cs2">
+      <UniqueIdentifier>{40caf733-c118-47f1-b2ee-de17c513947b}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="cs2autobunnyhop.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Cs2\animationsystem_dll.hpp">
+      <Filter>Cs2</Filter>
+    </ClInclude>
+    <ClInclude Include="Cs2\buttons.hpp">
+      <Filter>Cs2</Filter>
+    </ClInclude>
+    <ClInclude Include="Cs2\client_dll.hpp">
+      <Filter>Cs2</Filter>
+    </ClInclude>
+    <ClInclude Include="Cs2\engine2_dll.hpp">
+      <Filter>Cs2</Filter>
+    </ClInclude>
+    <ClInclude Include="Cs2\host_dll.hpp">
+      <Filter>Cs2</Filter>
+    </ClInclude>
+    <ClInclude Include="Cs2\interfaces.hpp">
+      <Filter>Cs2</Filter>
+    </ClInclude>
+    <ClInclude Include="Cs2\materialsystem2_dll.hpp">
+      <Filter>Cs2</Filter>
+    </ClInclude>
+    <ClInclude Include="Cs2\networksystem_dll.hpp">
+      <Filter>Cs2</Filter>
+    </ClInclude>
+    <ClInclude Include="Cs2\offsets.hpp">
+      <Filter>Cs2</Filter>
+    </ClInclude>
+    <ClInclude Include="Cs2\panorama_dll.hpp">
+      <Filter>Cs2</Filter>
+    </ClInclude>
+    <ClInclude Include="Cs2\particles_dll.hpp">
+      <Filter>Cs2</Filter>
+    </ClInclude>
+    <ClInclude Include="Cs2\pulse_system_dll.hpp">
+      <Filter>Cs2</Filter>
+    </ClInclude>
+    <ClInclude Include="Cs2\rendersystemdx11_dll.hpp">
+      <Filter>Cs2</Filter>
+    </ClInclude>
+    <ClInclude Include="Cs2\resourcesystem_dll.hpp">
+      <Filter>Cs2</Filter>
+    </ClInclude>
+    <ClInclude Include="Cs2\scenesystem_dll.hpp">
+      <Filter>Cs2</Filter>
+    </ClInclude>
+    <ClInclude Include="Cs2\schemasystem_dll.hpp">
+      <Filter>Cs2</Filter>
+    </ClInclude>
+    <ClInclude Include="Cs2\server_dll.hpp">
+      <Filter>Cs2</Filter>
+    </ClInclude>
+    <ClInclude Include="Cs2\soundsystem_dll.hpp">
+      <Filter>Cs2</Filter>
+    </ClInclude>
+    <ClInclude Include="Cs2\steamaudio_dll.hpp">
+      <Filter>Cs2</Filter>
+    </ClInclude>
+    <ClInclude Include="Cs2\vphysics2_dll.hpp">
+      <Filter>Cs2</Filter>
+    </ClInclude>
+    <ClInclude Include="Cs2\worldrenderer_dll.hpp">
+      <Filter>Cs2</Filter>
+    </ClInclude>
+    <ClInclude Include="offsets.h">
+      <Filter>Cs2</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

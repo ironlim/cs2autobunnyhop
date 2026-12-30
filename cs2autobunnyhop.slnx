@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="cs2autobunnyhop/cs2autobunnyhop.vcxproj" Id="720bd49e-4db8-4437-adbf-98a61affcae5" />
+</Solution>
